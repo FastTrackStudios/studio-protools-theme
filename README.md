@@ -19,21 +19,29 @@ Every picture is drawn by Studio's own views (the showcase: `just theme-gallery 
 
 ### Arrangement
 
-*Not yet:* Arrangement with automation (the showcase has no shot of it yet).
-
-*Not yet:* Arrangement with tempo and time signature changes (the showcase has no shot of it yet).
-
 **Arrangement**
 
 | Dark | Classic |
 |---|---|
 | <a href="gallery/pro-tools/arrangement.png"><img src="gallery/pro-tools/arrangement.png" width="480" alt="Arrangement, Dark"></a> | <a href="gallery/pro-tools-classic/arrangement.png"><img src="gallery/pro-tools-classic/arrangement.png" width="480" alt="Arrangement, Classic"></a> |
 
+**Arrangement with automation**
+
+| Dark | Classic |
+|---|---|
+| <a href="gallery/pro-tools/arrangement-with-automation.png"><img src="gallery/pro-tools/arrangement-with-automation.png" width="480" alt="Arrangement with automation, Dark"></a> | <a href="gallery/pro-tools-classic/arrangement-with-automation.png"><img src="gallery/pro-tools-classic/arrangement-with-automation.png" width="480" alt="Arrangement with automation, Classic"></a> |
+
 **Arrangement with comping lanes**
 
 | Dark | Classic |
 |---|---|
 | <a href="gallery/pro-tools/arrangement-with-comping-lanes.png"><img src="gallery/pro-tools/arrangement-with-comping-lanes.png" width="480" alt="Arrangement with comping lanes, Dark"></a> | <a href="gallery/pro-tools-classic/arrangement-with-comping-lanes.png"><img src="gallery/pro-tools-classic/arrangement-with-comping-lanes.png" width="480" alt="Arrangement with comping lanes, Classic"></a> |
+
+**Arrangement with tempo and time signature changes**
+
+| Dark | Classic |
+|---|---|
+| <a href="gallery/pro-tools/arrangement-with-tempo-and-time-signature-changes.png"><img src="gallery/pro-tools/arrangement-with-tempo-and-time-signature-changes.png" width="480" alt="Arrangement with tempo and time signature changes, Dark"></a> | <a href="gallery/pro-tools-classic/arrangement-with-tempo-and-time-signature-changes.png"><img src="gallery/pro-tools-classic/arrangement-with-tempo-and-time-signature-changes.png" width="480" alt="Arrangement with tempo and time signature changes, Classic"></a> |
 
 ### Mixer
 
@@ -43,7 +51,9 @@ Every picture is drawn by Studio's own views (the showcase: `just theme-gallery 
 
 ### MIDI editor
 
-*Not yet:* Studio has the MIDI editor's view model (its hues are this pack's `editor.*` tokens, set and audited) and no editor view to draw yet.
+| Dark | Classic |
+|---|---|
+| <a href="gallery/pro-tools/midi-editor.png"><img src="gallery/pro-tools/midi-editor.png" width="480" alt="Midi editor, Dark"></a> | <a href="gallery/pro-tools-classic/midi-editor.png"><img src="gallery/pro-tools-classic/midi-editor.png" width="480" alt="Midi editor, Classic"></a> |
 
 ### Transport and progress bar
 
@@ -57,11 +67,14 @@ Every picture is drawn by Studio's own views (the showcase: `just theme-gallery 
 
 **Sizes.** Each still is drawn at the size below and shown at 480 px wide (click for full size):
 
-- `tcp.png`: 343×697, at most 56 KiB
-- `arrangement.png`: 1280×800, at most 96 KiB
-- `arrangement-with-comping-lanes.png`: 937×58, at most 3 KiB
-- `mixer.png`: 1280×800, at most 34 KiB
-- `transport-and-progress.png`: 1280×360, at most 13 KiB
+- `tcp.png`: 343×644, at most 26 KiB
+- `arrangement.png`: 1280×800, at most 84 KiB
+- `arrangement-with-automation.png`: 1280×800, at most 79 KiB
+- `arrangement-with-comping-lanes.png`: 937×61, at most 3 KiB
+- `arrangement-with-tempo-and-time-signature-changes.png`: 1280×800, at most 85 KiB
+- `mixer.png`: 1280×800, at most 23 KiB
+- `midi-editor.png`: 1280×800, at most 28 KiB
+- `transport-and-progress.png`: 1280×360, at most 11 KiB
 
 <!-- /gallery -->
 
