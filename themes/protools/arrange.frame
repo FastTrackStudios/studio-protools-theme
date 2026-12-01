@@ -6,7 +6,7 @@
   <Page name="item.audio">
     <Frame name="Clip" w=160 h=57 bind:w="w" bind:h="h" clip=true>
       <Rectangle name="Body" w=160 h=57 radius=2 bind:w="w" bind:h="h" bind:fill="item.muted ? mix(item.color, #808080, 0.75) : mix(item.color, #000000, 0.12)" />
-      <Rectangle name="%peaks" y=1 w=160 h=33 bind:w="w" bind:h="max(h - 14, 0)" bind:fill="alpha(#000000, 0.85)" bind:visible="!item.offline && h > 16" />
+      <Rectangle name="%peaks" y=1 w=160 h=33 bind:w="w" bind:h="max(h - 14, 0)" arg:ink="alpha(#000000, 0.85)" bind:visible="!item.offline && h > 16" />
       <Text name="Offline" y=20 w=160 h=12 size=9 text-align="center" bind:w="w" bind:y="h / 2 - 8" bind:visible="item.offline" fill="#000000">offline</Text>
       <Rectangle name="Fade in box" w=10 h=44 bind:w="item.fade_in" bind:h="max(h - 13, 0)" bind:fill="alpha(#000000, 0.28)" bind:visible="item.fade_in > 0" />
       <Vector name="Fade in curve" w=10 h=44 geometry="M0,44 C3,10 6,2 10,0" bind:geometry="\"M0,\" + fmt(h - 13, 2) + \" C\" + fmt(item.fade_in * 0.3, 2) + \",\" + fmt((h - 13) * 0.25, 2) + \" \" + fmt(item.fade_in * 0.6, 2) + \",0 \" + fmt(item.fade_in, 2) + \",0\"" stroke-weight=1 stroke="#000000" bind:visible="item.fade_in > 0" />
@@ -26,7 +26,7 @@
   <Page name="item.midi">
     <Frame name="Clip" w=160 h=57 bind:w="w" bind:h="h" clip=true>
       <Rectangle name="Body" w=160 h=57 radius=2 bind:w="w" bind:h="h" bind:fill="item.muted ? mix(item.color, #808080, 0.75) : mix(item.color, #000000, 0.12)" />
-      <Rectangle name="%notes" y=1 w=160 h=33 bind:w="w" bind:h="max(h - 14, 0)" bind:fill="#000000" bind:visible="!item.offline && h > 16" />
+      <Rectangle name="%notes" y=1 w=160 h=33 bind:w="w" bind:h="max(h - 14, 0)" arg:ink="#000000" bind:visible="!item.offline && h > 16" />
       <Text name="Offline" y=20 w=160 h=12 size=9 text-align="center" bind:w="w" bind:y="h / 2 - 8" bind:visible="item.offline" fill="#000000">offline</Text>
       <Rectangle name="Fade in box" w=10 h=44 bind:w="item.fade_in" bind:h="max(h - 13, 0)" bind:fill="alpha(#000000, 0.28)" bind:visible="item.fade_in > 0" />
       <Vector name="Fade in curve" w=10 h=44 geometry="M0,44 C3,10 6,2 10,0" bind:geometry="\"M0,\" + fmt(h - 13, 2) + \" C\" + fmt(item.fade_in * 0.3, 2) + \",\" + fmt((h - 13) * 0.25, 2) + \" \" + fmt(item.fade_in * 0.6, 2) + \",0 \" + fmt(item.fade_in, 2) + \",0\"" stroke-weight=1 stroke="#000000" bind:visible="item.fade_in > 0" />
@@ -46,7 +46,7 @@
   <Page name="item.lighting">
     <Frame name="Clip" w=160 h=57 bind:w="w" bind:h="h" clip=true>
       <Rectangle name="Body" w=160 h=57 radius=2 bind:w="w" bind:h="h" bind:fill="item.muted ? mix(item.color, #808080, 0.75) : mix(item.color, #000000, 0.12)" />
-      <Rectangle name="%swatches" y=1 w=160 h=33 bind:w="w" bind:h="max(h - 14, 0)" bind:fill="#000000" bind:visible="!item.offline && h > 16" />
+      <Rectangle name="%swatches" y=1 w=160 h=33 bind:w="w" bind:h="max(h - 14, 0)" arg:ink="#000000" bind:visible="!item.offline && h > 16" />
       <Text name="Offline" y=20 w=160 h=12 size=9 text-align="center" bind:w="w" bind:y="h / 2 - 8" bind:visible="item.offline" fill="#000000">offline</Text>
       <Rectangle name="Fade in box" w=10 h=44 bind:w="item.fade_in" bind:h="max(h - 13, 0)" bind:fill="alpha(#000000, 0.28)" bind:visible="item.fade_in > 0" />
       <Vector name="Fade in curve" w=10 h=44 geometry="M0,44 C3,10 6,2 10,0" bind:geometry="\"M0,\" + fmt(h - 13, 2) + \" C\" + fmt(item.fade_in * 0.3, 2) + \",\" + fmt((h - 13) * 0.25, 2) + \" \" + fmt(item.fade_in * 0.6, 2) + \",0 \" + fmt(item.fade_in, 2) + \",0\"" stroke-weight=1 stroke="#000000" bind:visible="item.fade_in > 0" />
@@ -66,7 +66,7 @@
   <Page name="item.video">
     <Frame name="Clip" w=160 h=57 bind:w="w" bind:h="h" clip=true>
       <Rectangle name="Body" w=160 h=57 radius=2 bind:w="w" bind:h="h" bind:fill="item.muted ? mix(item.color, #808080, 0.75) : mix(item.color, #000000, 0.12)" />
-      <Rectangle name="%frames" y=1 w=160 h=33 bind:w="w" bind:h="max(h - 14, 0)" bind:fill="#000000" bind:visible="!item.offline && h > 16" />
+      <Rectangle name="%frames" y=1 w=160 h=33 bind:w="w" bind:h="max(h - 14, 0)" arg:ink="#000000" bind:visible="!item.offline && h > 16" />
       <Text name="Offline" y=20 w=160 h=12 size=9 text-align="center" bind:w="w" bind:y="h / 2 - 8" bind:visible="item.offline" fill="#000000">offline</Text>
       <Rectangle name="Fade in box" w=10 h=44 bind:w="item.fade_in" bind:h="max(h - 13, 0)" bind:fill="alpha(#000000, 0.28)" bind:visible="item.fade_in > 0" />
       <Vector name="Fade in curve" w=10 h=44 geometry="M0,44 C3,10 6,2 10,0" bind:geometry="\"M0,\" + fmt(h - 13, 2) + \" C\" + fmt(item.fade_in * 0.3, 2) + \",\" + fmt((h - 13) * 0.25, 2) + \" \" + fmt(item.fade_in * 0.6, 2) + \",0 \" + fmt(item.fade_in, 2) + \",0\"" stroke-weight=1 stroke="#000000" bind:visible="item.fade_in > 0" />
@@ -243,7 +243,7 @@
   <Page name="lane.envelope">
     <Frame name="Root" w=800 h=41 bind:w="w" bind:h="h">
       <Rectangle name="Ground" w=800 h=40 bind:w="w" bind:h="h - 1" bind:fill="darken($arrange.row, 0.2)" />
-      <Rectangle name="%curve" w=800 h=40 bind:w="w" bind:h="h - 1" bind:fill="lane.tint" />
+      <Rectangle name="%curve" w=800 h=40 bind:w="w" bind:h="h - 1" arg:ink="lane.tint" />
       <Rectangle name="Divider" y=40 w=800 h=1 bind:y="h - 1" bind:w="w" fill="#000000" />
       <Frame name="@foot" y=38 w=800 h=5 bind:y="h - 3" bind:w="w" />
     </Frame>
@@ -257,7 +257,7 @@
     <Frame name="Root" w=120 h=40 bind:w="w" bind:h="h">
       <Rectangle name="Ground" w=120 h=40 bind:w="w" bind:h="h" bind:fill="alpha(lane.tint, 0.25)" />
       <Rectangle name="Frame" x=0.5 y=0.5 w=119 h=39 bind:w="w - 1" bind:h="h - 1" stroke-weight=1 stroke="#000000" />
-      <Rectangle name="%curve" w=120 h=28 bind:w="w" bind:h="max(h - 12, 0)" bind:fill="lane.tint" />
+      <Rectangle name="%curve" w=120 h=28 bind:w="w" bind:h="max(h - 12, 0)" arg:ink="lane.tint" />
       <Text name="Name" x=3 y=29 w=114 h=10 size=8 bind:w="max(w - 6, 0)" bind:y="h - 11" bind:text="(automation.pooled ? \"∞ \" : \"\") + item.name" fill="#ffffff">Item</Text>
     </Frame>
   </Page>
