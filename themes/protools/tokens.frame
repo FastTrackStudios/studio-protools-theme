@@ -208,13 +208,13 @@
     <Var name="editor.cc_5" dark="#2dd4bf" classic="#2dd4bf" />
     <Var name="editor.cc_6" dark="#fb7185" classic="#fb7185" />
     <Var name="editor.cc_7" dark="#94a3b8" classic="#94a3b8" />
-    <Var name="editor.family_cymbal" dark="#41323a" classic="#93848c" />
-    <Var name="editor.family_hat" dark="#283d41" classic="#7a8f92" />
-    <Var name="editor.family_kick" dark="#412c2c" classic="#937e7e" />
-    <Var name="editor.family_other" dark="#373738" classic="#89898a" />
-    <Var name="editor.family_ride" dark="#303842" classic="#818a94" />
-    <Var name="editor.family_snare" dark="#413725" classic="#938977" />
-    <Var name="editor.family_tom" dark="#38402a" classic="#89927c" />
+    <Var name="editor.family_cymbal" dark="#bca5b1" classic="#c6afbb" />
+    <Var name="editor.family_hat" dark="#96b6bb" classic="#a0c0c5" />
+    <Var name="editor.family_kick" dark="#bb9d9d" classic="#c5a6a6" />
+    <Var name="editor.family_other" dark="#adadaf" classic="#b7b7b9" />
+    <Var name="editor.family_ride" dark="#a2aebd" classic="#abb8c7" />
+    <Var name="editor.family_snare" dark="#bcad92" classic="#c6b79c" />
+    <Var name="editor.family_tom" dark="#aeba9a" classic="#b8c4a4" />
     <Var name="editor.microtonal" dark="$editor.zone" classic="$editor.zone" />
     <Var name="editor.string_0" dark="#f97316" classic="#f97316" />
     <Var name="editor.string_1" dark="#f59e0b" classic="#f59e0b" />
