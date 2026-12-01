@@ -9,13 +9,13 @@ It's a look-alike in style only. Nothing in it is taken from Avid or from the th
 
 Every picture is drawn by Studio's own views (the showcase: `just theme-gallery <this folder>` in a Studio checkout); regenerate rather than edit.
 
-<p align="center"><img src="gallery/pro-tools/arrangement.png" width="960" alt="The arrangement, Dark pro-tools-classic=Classic"></p>
+<p align="center"><img src="gallery/pro-tools/arrangement.png" width="960" alt="The arrangement, Dark"></p>
 
 ### Track panel (TCP)
 
-| Dark pro-tools-classic=Classic |
-|---|
-| <a href="gallery/pro-tools/tcp.png"><img src="gallery/pro-tools/tcp.png" width="960" alt="Track panel, Dark pro-tools-classic=Classic"></a> |
+| Dark | Classic |
+|---|---|
+| <a href="gallery/pro-tools/tcp.png"><img src="gallery/pro-tools/tcp.png" width="480" alt="Track panel, Dark"></a> | <a href="gallery/pro-tools-classic/tcp.png"><img src="gallery/pro-tools-classic/tcp.png" width="480" alt="Track panel, Classic"></a> |
 
 ### Arrangement
 
@@ -25,21 +25,21 @@ Every picture is drawn by Studio's own views (the showcase: `just theme-gallery 
 
 **Arrangement**
 
-| Dark pro-tools-classic=Classic |
-|---|
-| <a href="gallery/pro-tools/arrangement.png"><img src="gallery/pro-tools/arrangement.png" width="960" alt="Arrangement, Dark pro-tools-classic=Classic"></a> |
+| Dark | Classic |
+|---|---|
+| <a href="gallery/pro-tools/arrangement.png"><img src="gallery/pro-tools/arrangement.png" width="480" alt="Arrangement, Dark"></a> | <a href="gallery/pro-tools-classic/arrangement.png"><img src="gallery/pro-tools-classic/arrangement.png" width="480" alt="Arrangement, Classic"></a> |
 
 **Arrangement with comping lanes**
 
-| Dark pro-tools-classic=Classic |
-|---|
-| <a href="gallery/pro-tools/arrangement-with-comping-lanes.png"><img src="gallery/pro-tools/arrangement-with-comping-lanes.png" width="960" alt="Arrangement with comping lanes, Dark pro-tools-classic=Classic"></a> |
+| Dark | Classic |
+|---|---|
+| <a href="gallery/pro-tools/arrangement-with-comping-lanes.png"><img src="gallery/pro-tools/arrangement-with-comping-lanes.png" width="480" alt="Arrangement with comping lanes, Dark"></a> | <a href="gallery/pro-tools-classic/arrangement-with-comping-lanes.png"><img src="gallery/pro-tools-classic/arrangement-with-comping-lanes.png" width="480" alt="Arrangement with comping lanes, Classic"></a> |
 
 ### Mixer
 
-| Dark pro-tools-classic=Classic |
-|---|
-| <a href="gallery/pro-tools/mixer.png"><img src="gallery/pro-tools/mixer.png" width="960" alt="Mixer, Dark pro-tools-classic=Classic"></a> |
+| Dark | Classic |
+|---|---|
+| <a href="gallery/pro-tools/mixer.png"><img src="gallery/pro-tools/mixer.png" width="480" alt="Mixer, Dark"></a> | <a href="gallery/pro-tools-classic/mixer.png"><img src="gallery/pro-tools-classic/mixer.png" width="480" alt="Mixer, Classic"></a> |
 
 ### MIDI editor
 
@@ -47,18 +47,18 @@ Every picture is drawn by Studio's own views (the showcase: `just theme-gallery 
 
 ### Transport and progress bar
 
-| Dark pro-tools-classic=Classic |
-|---|
-| <a href="gallery/pro-tools/transport-and-progress.png"><img src="gallery/pro-tools/transport-and-progress.png" width="960" alt="Transport and progress, Dark pro-tools-classic=Classic"></a> |
+| Dark | Classic |
+|---|---|
+| <a href="gallery/pro-tools/transport-and-progress.png"><img src="gallery/pro-tools/transport-and-progress.png" width="480" alt="Transport and progress, Dark"></a> | <a href="gallery/pro-tools-classic/transport-and-progress.png"><img src="gallery/pro-tools-classic/transport-and-progress.png" width="480" alt="Transport and progress, Classic"></a> |
 
 ### Arrangement, gesture by gesture
 
 *Not yet:* the showcase's clip of each gesture, in this pack's themes.
 
-**Sizes.** Each still is drawn at the size below and shown at 960 px wide (click for full size):
+**Sizes.** Each still is drawn at the size below and shown at 480 px wide (click for full size):
 
 - `tcp.png`: 343×697, at most 56 KiB
-- `arrangement.png`: 1280×800, at most 95 KiB
+- `arrangement.png`: 1280×800, at most 96 KiB
 - `arrangement-with-comping-lanes.png`: 937×58, at most 3 KiB
 - `mixer.png`: 1280×800, at most 34 KiB
 - `transport-and-progress.png`: 1280×360, at most 13 KiB

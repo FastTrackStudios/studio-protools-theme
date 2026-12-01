@@ -273,5 +273,11 @@
     <Var name="transport.play" dark="$meter.safe" classic="$meter.safe" />
     <Var name="transport.record" dark="$rec" classic="$rec" />
     <Var name="transport.time" dark="$text.bright" classic="$text.bright" />
+    <!-- an envelope's automation mode, lit -->
+    <Var name="automation.read" dark="$meter.safe" classic="$meter.safe" />
+    <Var name="automation.write" dark="$rec" classic="$rec" />
+    <Var name="automation.touch" dark="$meter.warn" classic="$meter.warn" />
+    <Var name="automation.latch" dark="#bd62db" classic="#bd62db" />
+    <Var name="automation.preview" dark="$accent" classic="$accent" />
   </Variables>
 </Document>
