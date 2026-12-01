@@ -32,6 +32,24 @@
         <Rectangle name="Meter well" w=12 h=40 bind:x="w - 22" bind:y="clamp((h - 16) / 2, 1, 4)" bind:h="max(h - 2 * clamp((h - 16) / 2, 1, 4), 1)" bind:fill="$meter.well" />
         <Rectangle name="Meter left" w=5 h=40 bind:x="w - 22" bind:y="clamp((h - 16) / 2, 1, 4)" bind:h="max(h - 2 * clamp((h - 16) / 2, 1, 4), 1)" bind:inset-top="max(h - 2 * clamp((h - 16) / 2, 1, 4), 1) * (1 - clamp(meter.left, 0, 1))" bind:visible="meter.left > 0.002" bind:fill="meter.left >= 0.8235 ? $meter.danger : (meter.left >= 0.72 ? $meter.warn : $meter.safe)" />
         <Rectangle name="Meter right" w=5 h=40 bind:x="w - 15" bind:y="clamp((h - 16) / 2, 1, 4)" bind:h="max(h - 2 * clamp((h - 16) / 2, 1, 4), 1)" bind:inset-top="max(h - 2 * clamp((h - 16) / 2, 1, 4), 1) * (1 - clamp(meter.right, 0, 1))" bind:visible="meter.right > 0.002" bind:fill="meter.right >= 0.8235 ? $meter.danger : (meter.right >= 0.72 ? $meter.warn : $meter.safe)" />
+        <!-- row two, after mute: automation, polarity, a folder's tools -->
+        <Frame name="Tools" w=343 h=60 bind:w="w" bind:h="h" bind:visible="h >= 40">
+          <Rectangle name="Auto" w=30 h=16 y=24 bind:x="(row.indent + 10) + 104" bind:fill="$local.slot" />
+          <Text name="Auto label" w=30 h=12 y=26 size=9 text-align="center" bind:x="(row.indent + 10) + 104" bind:fill="$local.section_ink">auto</Text>
+          <Rectangle name="Polarity" w=18 h=16 y=24 bind:x="(row.indent + 10) + 136" bind:fill="track.phase ? $local.slot_full : $local.slot" />
+          <Text name="Phi" w=18 h=12 y=26 size=9 text-align="center" bind:x="(row.indent + 10) + 136" bind:fill="track.phase ? $local.slot_ink : $local.section_ink">Ø</Text>
+          <Frame name="Folder tools" w=343 h=60 bind:visible="track.folder">
+            <Rectangle name="Hits" w=28 h=16 y=24 bind:x="(row.indent + 10) + 156" bind:fill="$local.slot" />
+            <Text name="Hits label" w=28 h=12 y=26 size=9 text-align="center" bind:x="(row.indent + 10) + 156" bind:fill="$local.section_ink">hits</Text>
+            <Rectangle name="Comp" w=34 h=16 y=24 bind:x="(row.indent + 10) + 186" bind:fill="$local.slot" />
+            <Text name="Comp label" w=34 h=12 y=26 size=9 text-align="center" bind:x="(row.indent + 10) + 186" bind:fill="$local.section_ink">comp</Text>
+          </Frame>
+        </Frame>
+        <Frame name="@number" w=10 h=10 bind:x="row.indent" bind:y="0" bind:w="8" bind:h="h" />
+        <Frame name="@envelopes" w=10 h=10 bind:x="(row.indent + 10) + 104" bind:y="24" bind:w="30" bind:h="16" bind:visible="h >= 40" />
+        <Frame name="@phase" w=10 h=10 bind:x="(row.indent + 10) + 136" bind:y="24" bind:w="18" bind:h="16" bind:visible="h >= 40" />
+        <Frame name="@hits" w=10 h=10 bind:x="(row.indent + 10) + 156" bind:y="24" bind:w="28" bind:h="16" bind:visible="h >= 40 && track.folder" />
+        <Frame name="@best-comp" w=10 h=10 bind:x="(row.indent + 10) + 186" bind:y="24" bind:w="34" bind:h="16" bind:visible="h >= 40 && track.folder" />
         <Frame name="@name" w=10 h=10 bind:x="(row.indent + 10)" bind:y="(h >= 40 ? 4 : clamp((h - 16) / 2, 0, 4))" bind:w="max(w - (row.indent + 10) - 30 - (h >= 40 ? 0 : 106), 0)" bind:h="16" />
         <Frame name="@folder" w=10 h=10 bind:x="(row.indent + 10)" bind:y="(h >= 40 ? 4 : clamp((h - 16) / 2, 0, 4))" bind:w="14" bind:h="16" bind:visible="track.folder" />
         <Frame name="@arm" w=10 h=10 bind:x="(h >= 40 ? (row.indent + 10) : w - 30 - 102)" bind:y="(h >= 40 ? 24 : clamp((h - 16) / 2, 0, 4))" bind:w="24" bind:h="16" bind:visible="ui.recording" />
