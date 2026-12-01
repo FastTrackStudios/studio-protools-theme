@@ -7,38 +7,61 @@ It's a look-alike in style only. Nothing in it is taken from Avid or from the th
 <!-- gallery -->
 ## Gallery
 
-Drawn by the views themselves on the view bench's song (`just gallery`); regenerate it rather than editing it.
+Every picture is drawn by Studio's own views (the showcase: `just theme-gallery <this folder>` in a Studio checkout); regenerate rather than edit.
 
-<img src="gallery/protools-classic/playing.png" width="480" alt="Classic: the song playing"> <img src="gallery/protools-dark/playing.png" width="480" alt="Dark: the song playing">
+<p align="center"><img src="gallery/pro-tools/arrangement.png" width="960" alt="The arrangement, Dark pro-tools-classic=Classic"></p>
 
-| | Classic (`protools-classic`) | Dark (`protools-dark`) |
-|---|---|---|
-| **Track panel**<br>Folders, track numbers and names, mute, solo, arm, the input and FX fields, a selected track | <a href="gallery/protools-classic/tcp.png"><img src="gallery/protools-classic/tcp.png" width="172" alt="Track panel, protools-classic"></a> | <a href="gallery/protools-dark/tcp.png"><img src="gallery/protools-dark/tcp.png" width="172" alt="Track panel, protools-dark"></a> |
-| **Arrangement**<br>The whole song: ruler, regions and markers, items, the edit cursor, a selected item | <a href="gallery/protools-classic/arrangement.png"><img src="gallery/protools-classic/arrangement.png" width="480" alt="Arrangement, protools-classic"></a> | <a href="gallery/protools-dark/arrangement.png"><img src="gallery/protools-dark/arrangement.png" width="480" alt="Arrangement, protools-dark"></a> |
-| **Arrangement, automation**<br>The bass's volume and pan envelopes, each in its own lane under the track | <a href="gallery/protools-classic/arrangement-automation.png"><img src="gallery/protools-classic/arrangement-automation.png" width="480" alt="Arrangement, automation, protools-classic"></a> | <a href="gallery/protools-dark/arrangement-automation.png"><img src="gallery/protools-dark/arrangement-automation.png" width="480" alt="Arrangement, automation, protools-dark"></a> |
-| **Arrangement, comping lanes**<br>The vocal's two takes on its lanes and the comp's areas outlined across them (the view draws the lanes in the track's row for now) | <a href="gallery/protools-classic/arrangement-comping.png"><img src="gallery/protools-classic/arrangement-comping.png" width="480" alt="Arrangement, comping lanes, protools-classic"></a> | <a href="gallery/protools-dark/arrangement-comping.png"><img src="gallery/protools-dark/arrangement-comping.png" width="480" alt="Arrangement, comping lanes, protools-dark"></a> |
-| **Mixer**<br>Every strip: folders, faders, pans, meters, the FX slots, names and numbers | <a href="gallery/protools-classic/mixer.png"><img src="gallery/protools-classic/mixer.png" width="480" alt="Mixer, protools-classic"></a> | <a href="gallery/protools-dark/mixer.png"><img src="gallery/protools-dark/mixer.png" width="480" alt="Mixer, protools-dark"></a> |
-| **Transport and progress**<br>The transport bar over the song's progress bar: sections, what has played, tempo and meter | <a href="gallery/protools-classic/transport.png"><img src="gallery/protools-classic/transport.png" width="480" alt="Transport and progress, protools-classic"></a> | <a href="gallery/protools-dark/transport.png"><img src="gallery/protools-dark/transport.png" width="480" alt="Transport and progress, protools-dark"></a> |
-| **Arrangement, phone**<br>The arrangement at a phone's width | <a href="gallery/protools-classic/arrangement-phone.png"><img src="gallery/protools-classic/arrangement-phone.png" width="195" alt="Arrangement, phone, protools-classic"></a> | <a href="gallery/protools-dark/arrangement-phone.png"><img src="gallery/protools-dark/arrangement-phone.png" width="195" alt="Arrangement, phone, protools-dark"></a> |
+### Track panel (TCP)
 
-**Sizes.** Each still is drawn at its window's size and shown at half that side by side (whole when a pack has one theme); click one for full size:
+| Dark pro-tools-classic=Classic |
+|---|
+| <a href="gallery/pro-tools/tcp.png"><img src="gallery/pro-tools/tcp.png" width="960" alt="Track panel, Dark pro-tools-classic=Classic"></a> |
 
-- `tcp.png`: 344×480, at most 35 KiB
-- `arrangement.png`: 960×540, at most 62 KiB
-- `arrangement-automation.png`: 960×540, at most 58 KiB
-- `arrangement-comping.png`: 960×440, at most 51 KiB
-- `mixer.png`: 960×540, at most 29 KiB
-- `transport.png`: 960×380, at most 20 KiB
-- `arrangement-phone.png`: 390×844, at most 65 KiB
-- `playing.png`: 480×270, 16 frames at 4 a second (an animated PNG), at most 317 KiB
+### Arrangement
 
-**Not drawn yet** (the old gallery had them):
+*Not yet:* Arrangement with automation (the showcase has no shot of it yet).
 
-- The MIDI editor (drum lanes, piano roll, controller lanes, a sung take, stacked lanes, its menu): the rewrite has its view model (whose hues are this pack's tokens) and no editor view yet.
-- The FX view's mix phases and macros: no FX view yet.
-- The mixer's inserts and Signal rack units, live (performance) strips, meters frozen at chosen levels: the mixer draws its own strip; a pack's Frame pages (`mcp.strip`, `rack.unit`) aren't drawn by the views yet, nor a meter held at a level.
-- Track states one by one (solo-safe, polarity, FX bypassed or missing, several selected): the bench's song has no such tracks yet.
-- The ruler across tempo and meter changes: the ruler is spaced by the first tempo.
+*Not yet:* Arrangement with tempo and time signature changes (the showcase has no shot of it yet).
+
+**Arrangement**
+
+| Dark pro-tools-classic=Classic |
+|---|
+| <a href="gallery/pro-tools/arrangement.png"><img src="gallery/pro-tools/arrangement.png" width="960" alt="Arrangement, Dark pro-tools-classic=Classic"></a> |
+
+**Arrangement with comping lanes**
+
+| Dark pro-tools-classic=Classic |
+|---|
+| <a href="gallery/pro-tools/arrangement-with-comping-lanes.png"><img src="gallery/pro-tools/arrangement-with-comping-lanes.png" width="960" alt="Arrangement with comping lanes, Dark pro-tools-classic=Classic"></a> |
+
+### Mixer
+
+| Dark pro-tools-classic=Classic |
+|---|
+| <a href="gallery/pro-tools/mixer.png"><img src="gallery/pro-tools/mixer.png" width="960" alt="Mixer, Dark pro-tools-classic=Classic"></a> |
+
+### MIDI editor
+
+*Not yet:* Studio has the MIDI editor's view model (its hues are this pack's `editor.*` tokens, set and audited) and no editor view to draw yet.
+
+### Transport and progress bar
+
+| Dark pro-tools-classic=Classic |
+|---|
+| <a href="gallery/pro-tools/transport-and-progress.png"><img src="gallery/pro-tools/transport-and-progress.png" width="960" alt="Transport and progress, Dark pro-tools-classic=Classic"></a> |
+
+### Arrangement, gesture by gesture
+
+*Not yet:* the showcase's clip of each gesture, in this pack's themes.
+
+**Sizes.** Each still is drawn at the size below and shown at 960 px wide (click for full size):
+
+- `tcp.png`: 343×697, at most 56 KiB
+- `arrangement.png`: 1280×800, at most 95 KiB
+- `arrangement-with-comping-lanes.png`: 937×58, at most 3 KiB
+- `mixer.png`: 1280×800, at most 34 KiB
+- `transport-and-progress.png`: 1280×360, at most 13 KiB
 
 <!-- /gallery -->
 
@@ -66,7 +89,7 @@ cargo run -p theme --bin daw-theme -- check <this folder>   # against the spec
 cargo run -p theme --bin daw-theme -- audit <this folder>   # every token set, text readable, track colours told apart, meters in order
 ```
 
-The gallery is drawn by Studio's own views (`just gallery <this folder>` in a Studio checkout).
+The gallery is drawn by Studio's own views (`just theme-gallery <this folder>` in a Studio checkout).
 
 ## What it looks like
 
