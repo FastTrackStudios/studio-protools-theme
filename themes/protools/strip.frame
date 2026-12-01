@@ -112,7 +112,8 @@
       <Frame name="@arm" w=10 h=10 bind:x="w / 2 + 2" bind:y="(64 + (h >= 520 ? 101 : 0) + (h >= 640 ? 101 : 0)) + 58" bind:w="24" bind:h="16" bind:visible="!ui.mixing" />
       <Frame name="@solo" w=10 h=10 bind:x="w / 2 - 26" bind:y="(64 + (h >= 520 ? 101 : 0) + (h >= 640 ? 101 : 0)) + 78" bind:w="24" bind:h="16" />
       <Frame name="@mute" w=10 h=10 bind:x="w / 2 + 2" bind:y="(64 + (h >= 520 ? 101 : 0) + (h >= 640 ? 101 : 0)) + 78" bind:w="24" bind:h="16" />
-      <Frame name="@fader" w=10 h=10 bind:x="0" bind:y="((64 + (h >= 520 ? 101 : 0) + (h >= 640 ? 101 : 0)) + 104)" bind:w="w / 2 + 4" bind:h="max(h - 50 - ((64 + (h >= 520 ? 101 : 0) + (h >= 640 ? 101 : 0)) + 104), 0)" />
+      <!-- The fader, or (a strip too short for one) the volume readout: dragged, either sets the volume. -->
+      <Frame name="@fader" w=10 h=10 bind:x="max(h - 50 - ((64 + (h >= 520 ? 101 : 0) + (h >= 640 ? 101 : 0)) + 104), 0) > 30 ? 0 : 6" bind:y="max(h - 50 - ((64 + (h >= 520 ? 101 : 0) + (h >= 640 ? 101 : 0)) + 104), 0) > 30 ? ((64 + (h >= 520 ? 101 : 0) + (h >= 640 ? 101 : 0)) + 104) : h - 44" bind:w="max(h - 50 - ((64 + (h >= 520 ? 101 : 0) + (h >= 640 ? 101 : 0)) + 104), 0) > 30 ? w / 2 + 4 : w - 12" bind:h="max(h - 50 - ((64 + (h >= 520 ? 101 : 0) + (h >= 640 ? 101 : 0)) + 104), 0) > 30 ? max(h - 50 - ((64 + (h >= 520 ? 101 : 0) + (h >= 640 ? 101 : 0)) + 104), 0) : 15" />
       <Frame name="@clip" w=10 h=10 bind:x="w / 2 + 6" bind:y="((64 + (h >= 520 ? 101 : 0) + (h >= 640 ? 101 : 0)) + 104) - 4" bind:w="12" bind:h="5" />
       <Frame name="@name" w=10 h=10 bind:x="0" bind:y="h - 24" bind:w="w" bind:h="18" />
       <Frame name="@folder" w=10 h=10 bind:x="0" bind:y="h - 24" bind:w="14" bind:h="18" bind:visible="track.folder" />
