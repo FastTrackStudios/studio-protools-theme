@@ -214,8 +214,8 @@
   </Page>
   <Page name="razor">
     <Frame name="Root" w=80 h=60 bind:w="w" bind:h="h">
-      <Rectangle name="Fill" w=80 h=60 bind:w="w" bind:h="h" fill="#ffffff40" />
-      <Rectangle name="Edge" x=0.5 y=0.5 w=79 h=59 bind:w="w - 1" bind:h="h - 1" stroke-weight=1 stroke="#ffffff" />
+      <Rectangle name="Fill" w=80 h=60 bind:w="w" bind:h="h" bind:fill="$arrange.razor" />
+      <Rectangle name="Edge" x=0.5 y=0.5 w=79 h=59 bind:w="w - 1" bind:h="h - 1" stroke-weight=1 bind:stroke="alpha($arrange.razor, 1)" />
     </Frame>
   </Page>
   <Page name="marquee">

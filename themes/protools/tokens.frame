@@ -189,6 +189,7 @@
     <!-- spec 2: every area the views draw natively. Most are this pack's own
          colours by reference; the hue runs are the shared ones. -->
     <Var name="arrange.selection" dark="#4a8fe740" classic="#2f6fcf40" />
+    <Var name="arrange.razor" dark="#ffffff40" classic="#ffffff40" />
     <Var name="border.strong" dark="$hardware.edge" classic="$hardware.edge" />
     <Var name="comp.active" dark="$accent" classic="$accent" />
     <Var name="comp.ground" dark="$arrange.row_alt" classic="$arrange.row_alt" />
